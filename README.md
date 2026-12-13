@@ -60,14 +60,6 @@ I'm focused on Artificial Intelligence, Machine Learning and Deep Learning, with
 | [**Laundry Shop Website**](https://github.com/vj6448403-arch/Laundry-shop-Web-Project) | Responsive laundry business website (HTML, CSS, JavaScript) |
 | [**Movie Recommender**](https://github.com/vj6448403-arch/MY-first-project) | Content-based movie recommender on TMDB data, in progress (Python, Pandas) |
 
----|---|
-| [**AI Bug Detector**](https://github.com/vj6448403-arch/AI-Bug-detector) | AI-powered tool for detecting bugs in code |
-| [**Email Phishing Detection using NLP**](https://github.com/vj6448403-arch/Email-Phishing-using-NLP) | Classifies phishing emails using Natural Language Processing |
-| [**Fake Email Detection**](https://github.com/vj6448403-arch/fake-email-detection) | Machine learning approach to identifying fake emails |
-| [**AI Support Ticketing**](https://github.com/vj6448403-arch/AI-Supporting-tickiting) | AI-assisted support ticket handling system |
-| [**Laundry Shop Web Project**](https://github.com/vj6448403-arch/Laundry-shop-Web-Project) | Web application for managing a laundry business |
-| [**TODO List**](https://github.com/vj6448403-arch/TODO-list-) | Simple task management application |
-
 ---
 
 ## 📊 GitHub Stats
