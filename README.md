@@ -54,6 +54,8 @@ I'm focused on Artificial Intelligence, Machine Learning and Deep Learning, with
 | [**AI Support Ticketing**](https://github.com/vj6448403-arch/ai-support-ticketing.zip) | Salesforce Service Cloud system for a telecom support team: auto-priority, SLA tracking, auto-escalation and an Agentforce AI ticket summarizer (Apex) |
 | [**MarsWalk Atlas**](https://github.com/vj6448403-arch/marswalk-atlas.) | NASA Space Apps project: Mars map with a live Mars clock, route checker (distance, daylight, hazards) and rover imagery (Node.js, Express, Leaflet) |
 | [**Web Dev Projects**](https://github.com/vj6448403-arch/TODO-list-) | MERN Workout Buddy, JWT authentication, React shoe store with cart and payment, React Router app, plus ML notebooks (phishing email and fake news detection) |
+| [**Email Phishing Detection**](https://github.com/vj6448403-arch/Email-Phishing-using-NLP) | NLP pipeline (TF-IDF) comparing Naive Bayes, Logistic Regression, Random Forest and a neural network, with a Gradio demo |
+| [**Fake News Detection**](https://github.com/vj6448403-arch/fake-email-detection) | BERT-based fake news classifier built with TensorFlow |
 | [**Laundry Shop Website**](https://github.com/vj6448403-arch/Laundry-shop-Web-Project) | Responsive laundry business website (HTML, CSS, JavaScript) |
 | [**Movie Recommender**](https://github.com/vj6448403-arch/MY-first-project) | Content-based movie recommender on TMDB data, in progress (Python, Pandas) |
 
