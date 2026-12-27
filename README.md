@@ -58,7 +58,9 @@ I'm focused on **Artificial Intelligence, Machine Learning, and Deep Learning**,
 
 | Project | Stack | Description |
 |---|---|---|
+| [**Multimodal RAG Assistant**](https://github.com/vj6448403-arch/multimodal-rag-assistant) | Python, scikit-learn, Pillow | Multimodal RAG pipeline indexing text, CSV tables, and images with visual search, grounded citations, eval metrics (`hit@k`/`MRR`), and optional Gemini/OpenAI-compatible backends |
 | [**RAG Document Q&A**](https://github.com/vj6448403-arch/rag-document-qa) | Python, scikit-learn, pytest | Retrieval-Augmented Generation pipeline with sentence chunking, TF-IDF retrieval, optional LLM backends (FreeLLMAPI / Anthropic), and source citations |
+| [**AI Sentiment & Aspect Analyzer**](https://github.com/vj6448403-arch/ai-sentiment-review-analyzer) | Python, scikit-learn, NLP | Product review sentiment & aspect-based analyzer with lexicon, TF-IDF + Logistic Regression, and hybrid modes plus CSV batch reports |
 | [**Email Phishing Detection**](https://github.com/vj6448403-arch/Email-Phishing-using-NLP) | Python, NLTK, scikit-learn, Gradio | NLP phishing classifier comparing Naive Bayes, Logistic Regression, Random Forest, and a neural network with an interactive Gradio demo |
 | [**Fake News Detection (BERT)**](https://github.com/vj6448403-arch/fake-email-detection) | Python, TensorFlow, BERT | BERT-based fake news classifier built with TensorFlow *(repo name: `fake-email-detection`)* |
 | [**AI Support Ticketing**](https://github.com/vj6448403-arch/ai-support-ticketing.zip) | Salesforce, Apex, Agentforce | Service Cloud ticketing system for telecom support with auto-priority, SLA tracking, escalation batch, and an Agentforce ticket summarizer |
