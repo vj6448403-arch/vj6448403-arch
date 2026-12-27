@@ -59,6 +59,7 @@ I'm focused on **Artificial Intelligence, Machine Learning, and Deep Learning**,
 | Project | Stack | Description |
 |---|---|---|
 | [**Multimodal RAG Assistant**](https://github.com/vj6448403-arch/multimodal-rag-assistant) | Python, scikit-learn, Pillow | Multimodal RAG pipeline indexing text, CSV tables, and images with visual search, grounded citations, eval metrics (`hit@k`/`MRR`), and optional Gemini/OpenAI-compatible backends |
+| [**AI Cybersecurity Threat Detection**](https://github.com/vj6448403-arch/ai-cybersecurity-threat-detection) | Python, scikit-learn, Pandas | Hybrid IDS & SOC triage engine combining 5-fold CV attack classification, Isolation Forest anomaly detection, `0–100` risk scoring, and MITRE ATT&CK mapping |
 | [**Face Emotion Recognition**](https://github.com/vj6448403-arch/face-emotion-recognition) | Python, TensorFlow, OpenCV | 7-class FER-2013 emotion recognition with a spatial Keras CNN, classical gradient-histogram baseline, CLAHE preprocessing, image annotation, and live webcam mode |
 | [**RAG Document Q&A**](https://github.com/vj6448403-arch/rag-document-qa) | Python, scikit-learn, pytest | Retrieval-Augmented Generation pipeline with sentence chunking, TF-IDF retrieval, optional LLM backends (FreeLLMAPI / Anthropic), and source citations |
 | [**AI Sentiment & Aspect Analyzer**](https://github.com/vj6448403-arch/ai-sentiment-review-analyzer) | Python, scikit-learn, NLP | Product review sentiment & aspect-based analyzer with lexicon, TF-IDF + Logistic Regression, and hybrid modes plus CSV batch reports |
